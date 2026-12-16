@@ -2,7 +2,7 @@
 // @name         UMindanao Blackboard Ultra - To Do ("Himua ni dawg")
 // @namespace    http://example.com/
 // @version      1.9
-// @description  Adds a "To Do" tab ("Himua ni dawg") to UMindanao Blackboard Ultra with dynamic semester/term dropdown filtering, ignore lists, keep-alive, and fast course landing.
+// @description  Adds a "To Do" tab to UMindanao Blackboard Ultra with dynamic semester/term dropdown filtering, ignore lists, keep-alive, and fast course landing.
 // @match        https://umindanao.blackboard.com/ultra/*
 // @grant        GM_addStyle
 // @run-at       document-idle
