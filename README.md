@@ -15,7 +15,7 @@ A lightweight userscript for **University of Mindanao Blackboard Learn Ultra** (
    - **Desktop (Chrome / Edge / Brave / Firefox):** [Violentmonkey](https://violentmonkey.github.io/) or [Tampermonkey](https://www.tampermonkey.net/)
    - **Android:** [Firefox](https://www.mozilla.org/firefox/browsers/mobile/android/) or [Edge Canary](https://play.google.com/store/apps/details?id=com.microsoft.emmx.canary) + Violentmonkey
 3. Click the direct install link below and confirm installation in your userscript manager:
-   - **[Install Script (Raw)](https://raw.githubusercontent.com/<your-username>/umindanao-blackboard-todo/main/umindanao-bb-todo.user.js)**
+   - **[Install Script (Raw)](https://raw.githubusercontent.com/killcoma/umindanao-blackboard-todo/refs/heads/main/umindanao-todo.user.js)**
 4. Log in to [UMindanao Blackboard](https://umindanao.blackboard.com/ultra/) and click **To Do** at the bottom of the left sidebar.
 
 ## Privacy & Permissions
